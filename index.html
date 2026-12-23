@@ -188,7 +188,7 @@
       </div>
     </section>
 
-    <section class="view" id="view-meals"><div class="section-head"><div><h2>Alimentación</h2><p>Organiza tus comidas y horarios.</p></div></div><div class="card"><h3>Plan de comidas</h3><div id="mealList"></div><form id="mealForm" class="form-grid" style="margin-top:15px"><label>Comida<input id="mealName" placeholder="Ej. Desayuno" required></label><label>Hora<input id="mealTime" type="time" value="08:00"></label><button class="btn" type="submit">Añadir comida</button></form></div></section>
+    <section class="view" id="view-meals"><div class="section-head"><div><h2>Alimentación</h2><p>Organiza tus comidas y horarios. Los planes son opcionales y editables.</p></div></div><div class="card"><h3>Planes semanales opcionales</h3><p>Elige un día para ver ideas de desayuno, almuerzo y cena. Puedes adaptar los platos a tus gustos y necesidades.</p><div class="tabs" id="mealPlanDays"><button class="tab active" data-meal-day="0">Lunes</button><button class="tab" data-meal-day="1">Martes</button><button class="tab" data-meal-day="2">Miércoles</button><button class="tab" data-meal-day="3">Jueves</button><button class="tab" data-meal-day="4">Viernes</button><button class="tab" data-meal-day="5">Sábado</button><button class="tab" data-meal-day="6">Domingo</button></div><div id="mealPlanPreview" class="list"></div><button class="btn soft" id="useMealPlan" style="margin-top:12px">Añadir este plan a mi agenda</button></div><div class="card" style="margin-top:16px"><h3>Mi plan personal</h3><div id="mealList"></div><form id="mealForm" class="form-grid" style="margin-top:15px"><label>Comida<input id="mealName" placeholder="Ej. Desayuno" required></label><label>Hora<input id="mealTime" type="time" value="08:00"></label><button class="btn" type="submit">Añadir comida</button></form></div></section>
     <section class="view" id="view-activity"><div class="section-head"><div><h2>Actividad</h2><p>Elige una rutina, sigue los ejercicios y registra lo que termines.</p></div></div>
       <div class="card"><h3>Elige tu nivel</h3><div class="routine-grid"><button class="routine-card" data-routine="light"><strong>🌿 Ligera</strong><span class="tiny muted">Para activar el cuerpo · 12–15 min</span></button><button class="routine-card" data-routine="normal"><strong>⚡ Normal</strong><span class="tiny muted">Un entrenamiento equilibrado · 18–20 min</span></button><button class="routine-card" data-routine="strong"><strong>🔥 Fuerte</strong><span class="tiny muted">Más exigente, con descansos · 22–25 min</span></button></div><div id="routineDetails" style="margin-top:16px"><div class="empty">Selecciona una rutina para ver los ejercicios.</div></div></div>
       <div class="card" style="margin-top:16px"><h3>Mi historial de actividad</h3><div id="activityList"></div><form id="activityForm" class="form-grid" style="margin-top:15px"><label>Otra actividad<input id="activityName" placeholder="Ej. Caminata" required></label><label>Duración (minutos)<input id="activityDuration" type="number" min="5" value="30"></label><button class="btn">Añadir actividad</button></form></div></section>
@@ -197,7 +197,7 @@
       <div class="grid two-col"><div class="card"><h3>Crear una meta de ahorro</h3><form id="financeGoalForm" class="grid"><label>¿Para qué estás ahorrando?<input id="financeGoalName" placeholder="Ej. Una camiseta" required></label><label>¿Cuánto quieres reunir? (CLP)<input id="financeGoalTarget" type="number" min="1" placeholder="40000" required></label><label>¿Cuánto tienes ahorrado? (CLP)<input id="financeGoalCurrent" type="number" min="0" value="0"></label><button class="btn">Guardar meta</button></form></div><div class="card"><h3>Un recordatorio antes de comprar</h3><div class="quote" id="spendingQuote">¿Lo necesito de verdad o solo lo quiero en este momento?</div><button class="btn soft" id="newQuote" style="margin-top:12px">Dame otra frase</button></div></div>
       <div class="section-head"><div><h3>Mis metas</h3><p>Actualiza tus ahorros cuando guardes dinero.</p></div></div><div id="financeGoals" class="list"></div>
     </section>
-    <section class="view" id="view-habits"><div class="section-head"><div><h2>Hábitos</h2><p>Pequeños pasos, constancia real.</p></div></div><div class="card"><h3>Mis hábitos</h3><div id="habitList"></div><form id="habitForm" class="row" style="margin-top:12px"><input id="habitName" placeholder="Añadir un hábito..." required><button class="btn">+</button></form></div></section>
+    <section class="view" id="view-habits"><div class="section-head"><div><h2>Hábitos</h2><p>Pequeños pasos, constancia real.</p></div></div><div class="card"><h3>Hábitos comunes</h3><p>Agrega solo los que te sirvan. No tienes que hacerlos todos.</p><div id="habitPresets" class="list" style="margin-top:12px"></div></div><div class="card" style="margin-top:16px"><h3>Mis hábitos</h3><div id="habitList"></div><form id="habitForm" class="row" style="margin-top:12px"><input id="habitName" placeholder="Añadir un hábito..." required><button class="btn">+</button></form></div></section>
     <section class="view" id="view-progress"><div class="section-head"><div><h2>Mi progreso</h2><p>Una mirada a tus actividades y objetivos.</p></div></div><div class="grid stats"><div class="card"><div class="stat-label">Tareas completadas</div><div class="stat-number" id="progressDone">0</div></div><div class="card"><div class="stat-label">Materias registradas</div><div class="stat-number" id="progressSubjects">0</div></div><div class="card"><div class="stat-label">Sesiones realizadas</div><div class="stat-number" id="progressSessions">0</div></div><div class="card"><div class="stat-label">Hábitos</div><div class="stat-number" id="progressHabits">0</div></div></div><div class="card"><h3>Tu avance diario</h3><div class="stat-number" id="progressPercent">0%</div><div class="progress"><span id="progressBar" style="width:0%"></span></div></div></section>
     <section class="view" id="view-settings"><div class="section-head"><div><h2>Configuración</h2><p>Adapta DAYFLOW a tu rutina.</p></div></div><div class="card"><form id="settingsForm" class="grid"><label>Tu nombre<input id="userName" placeholder="¿Cómo te llamas?"></label><div class="form-grid"><label>Hora de despertar<input id="wakeTime" type="time" value="07:00"></label><label>Hora de dormir<input id="sleepTime" type="time" value="22:30"></label></div><label>Ocupación<select id="occupation"><option>Estudiante</option><option>Universitario/a</option><option>Trabajador/a</option><option>Trabajo y estudio</option><option>Otra</option></select></label><button class="btn">Guardar preferencias</button></form><p style="margin-top:15px">Los datos de esta demo se guardan localmente en este navegador. No se sincronizan entre dispositivos.</p></div></section>
   </main>
@@ -265,11 +265,29 @@ function renderCalendar(){
   ].sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
   $("#calendarList").innerHTML=items.length?items.map(i=>`<div class="calendar-item"><div class="calendar-time">${i.date}<br>${i.time||"Todo el día"}</div><div><div class="calendar-title">${escapeHTML(i.title)}</div><div class="list-sub">${i.kind}</div></div></div>`).join(""):'<div class="empty">Tu calendario está despejado. Añade una sesión o compromiso.</div>';
 }
+const habitPresets=["Beber agua durante el día","Leer 10 minutos","Ordenar mi espacio","Preparar la mochila o bolso","Hacer una pausa sin pantallas","Caminar o moverme un rato","Acostarme a una hora estable","Escribir cómo me fue hoy","Cepillarme los dientes","Estudiar o repasar 15 minutos"];
+const mealPlans=[
+ [{name:"Desayuno: yogur con avena y fruta",time:"08:00"},{name:"Almuerzo: pollo, arroz y ensalada",time:"13:30"},{name:"Cena: tortilla de verduras y pan",time:"20:00"}],
+ [{name:"Desayuno: tostadas con queso y fruta",time:"08:00"},{name:"Almuerzo: lentejas con verduras",time:"13:30"},{name:"Cena: sándwich de huevo y tomate",time:"20:00"}],
+ [{name:"Desayuno: leche, cereal y plátano",time:"08:00"},{name:"Almuerzo: pescado, papas y ensalada",time:"13:30"},{name:"Cena: crema de verduras y tostadas",time:"20:00"}],
+ [{name:"Desayuno: yogur con fruta y frutos secos",time:"08:00"},{name:"Almuerzo: carne o legumbres con quinoa",time:"13:30"},{name:"Cena: quesadilla con verduras",time:"20:00"}],
+ [{name:"Desayuno: marraqueta con huevo y fruta",time:"08:00"},{name:"Almuerzo: pasta con salsa de tomate y atún",time:"13:30"},{name:"Cena: ensalada completa con pan",time:"20:00"}],
+ [{name:"Desayuno: panqueques de avena y fruta",time:"09:00"},{name:"Almuerzo: arroz con pollo y verduras",time:"13:30"},{name:"Cena: sopa casera y sándwich",time:"20:00"}],
+ [{name:"Desayuno: tostadas, queso y fruta",time:"09:00"},{name:"Almuerzo: pastel de papas con ensalada",time:"14:00"},{name:"Cena: omelette y verduras",time:"20:00"}]
+];
+let selectedMealDay=0;
+function renderMealPlan(){
+  $$("[data-meal-day]").forEach(b=>b.classList.toggle("active",+b.dataset.mealDay===selectedMealDay));
+  $("#mealPlanPreview").innerHTML=mealPlans[selectedMealDay].map(m=>`<div class="list-item"><div><div class="list-title">${escapeHTML(m.name)}</div><div class="list-sub">${m.time}</div></div></div>`).join("");
+}
+function renderHabitPresets(){
+  $("#habitPresets").innerHTML=habitPresets.map((h,i)=>{const exists=data.habits.some(x=>x.name.toLowerCase()===h.toLowerCase());return `<div class="list-item"><div class="list-title">${escapeHTML(h)}</div><button class="btn ${exists?"secondary":"soft"} small" data-add-habit-preset="${i}" ${exists?"disabled":""}>${exists?"Añadido":"＋ Añadir"}</button></div>`}).join("");
+}
 function renderOther(){
   $("#mealList").innerHTML=data.meals.map((m,i)=>`<div class="list-item"><div><div class="list-title">${escapeHTML(m.name)}</div><div class="list-sub">${m.time}</div></div><button class="icon-btn" data-delete-meal="${i}">×</button></div>`).join("");
   $("#activityList").innerHTML=data.activities.length?data.activities.map((a,i)=>`<div class="list-item"><div><div class="list-title">${escapeHTML(a.name)} · ${a.duration} min</div><div class="list-sub">${a.date||today()}${a.level?" · Rutina "+escapeHTML(a.level):""}</div></div><button class="icon-btn" data-delete-activity="${i}">×</button></div>`).join(""):'<div class="empty">Todavía no has registrado actividad.</div>';
-  $("#habitList").innerHTML=data.habits.length?data.habits.map((h,i)=>`<label class="task"><input type="checkbox" data-habit="${i}" ${h.done?"checked":""}><span class="task-name">${escapeHTML(h.name)}</span></label>`).join(""):'<div class="empty">Añade un hábito para empezar.</div>';
-  renderFinance();
+  $("#habitList").innerHTML=data.habits.length?data.habits.map((h,i)=>`<div class="task"><label style="display:flex;align-items:center;gap:10px;flex:1"><input type="checkbox" data-habit="${i}" ${h.done?"checked":""}><span class="task-name">${escapeHTML(h.name)}</span></label><button class="icon-btn" data-delete-habit="${i}" aria-label="Eliminar hábito">×</button></div>`).join(""):'<div class="empty">Añade un hábito para empezar.</div>';
+  renderHabitPresets();renderFinance();
   $("#progressDone").textContent=data.tasks.filter(t=>t.done).length;$("#progressSubjects").textContent=data.subjects.length;$("#progressSessions").textContent=data.sessions.filter(s=>s.done).length;$("#progressHabits").textContent=data.habits.filter(h=>h.done).length;
   const p=data.tasks.length?Math.round(data.tasks.filter(t=>t.done).length/data.tasks.length*100):0;$("#progressPercent").textContent=p+"%";$("#progressBar").style.width=p+"%";
 }
@@ -320,6 +338,8 @@ document.addEventListener("click",e=>{
   const dm=e.target.closest("[data-delete-meal]");if(dm){data.meals.splice(+dm.dataset.deleteMeal,1);save()}
   const da=e.target.closest("[data-delete-activity]");if(da){data.activities.splice(+da.dataset.deleteActivity,1);save()}
   const dh=e.target.closest("[data-habit]");if(dh){data.habits[+dh.dataset.habit].done=dh.checked;save()}
+  const dp=e.target.closest("[data-add-habit-preset]");if(dp){const name=habitPresets[+dp.dataset.addHabitPreset];if(!data.habits.some(h=>h.name.toLowerCase()===name.toLowerCase())){data.habits.push({name,done:false});save();toast("Hábito añadido")}}
+  const delh=e.target.closest("[data-delete-habit]");if(delh){data.habits.splice(+delh.dataset.deleteHabit,1);save()}
   const qo=e.target.closest("[data-answer]");if(qo){$$("[data-answer]").forEach(b=>b.classList.remove("selected"));qo.classList.add("selected");const correct=qo.dataset.answer==="a";$("#quizFeedback").innerHTML=`<div class="feedback ${correct?"good":"bad"}">${correct?"¡Correcto!":"No es correcto."} La búsqueda de nuevas rutas comerciales fue uno de los principales motivos de los viajes de exploración europeos.</div>`;$("#quizScore").textContent=correct?"1 / 1":"0 / 1"}
 });
 $("#taskForm").addEventListener("submit",e=>{e.preventDefault();data.tasks.push({name:$("#taskInput").value.trim(),done:false});$("#taskInput").value="";save()});
@@ -338,6 +358,8 @@ $("#autoPlan").addEventListener("click",()=>{
   save();setStudyTab("sessions");toast(added?`Propuesta creada: ${added} sesiones. Revisa el calendario.`:"Ya tienes sesiones para esos días.")
 });
 $("#mealForm").addEventListener("submit",e=>{e.preventDefault();data.meals.push({name:$("#mealName").value.trim(),time:$("#mealTime").value});e.target.reset();save()});
+$("#mealPlanDays").addEventListener("click",e=>{const b=e.target.closest("[data-meal-day]");if(b){selectedMealDay=+b.dataset.mealDay;renderMealPlan()}});
+$("#useMealPlan").addEventListener("click",()=>{data.meals=mealPlans[selectedMealDay].map(m=>({...m}));save();toast("Plan añadido. Puedes editarlo o quitar comidas.")});
 $("#activityForm").addEventListener("submit",e=>{e.preventDefault();data.activities.push({name:$("#activityName").value.trim(),duration:+$("#activityDuration").value,date:today()});e.target.reset();save()});
 $("#financeGoalForm").addEventListener("submit",e=>{e.preventDefault();data.financeGoals=data.financeGoals||[];data.financeGoals.push({id:Date.now(),name:$("#financeGoalName").value.trim(),target:+$("#financeGoalTarget").value,current:+$("#financeGoalCurrent").value||0});e.target.reset();$("#financeGoalCurrent").value=0;save();toast("Meta de ahorro creada")});
 $("#newQuote").addEventListener("click",()=>{$("#spendingQuote").textContent=quotes[Math.floor(Math.random()*quotes.length)]});
@@ -347,7 +369,7 @@ $("#habitForm").addEventListener("submit",e=>{e.preventDefault();data.habits.pus
 $("#settingsForm").addEventListener("submit",e=>{e.preventDefault();data.name=$("#userName").value.trim()||"Alex";data.wake=$("#wakeTime").value;data.sleep=$("#sleepTime").value;data.occupation=$("#occupation").value;save();toast("Preferencias guardadas")});
 $("#addCalendarBtn").addEventListener("click",()=>{showView("studies");setStudyTab("sessions");toast("Puedes añadir sesiones desde Estudios")});
 $("#sessionDate").value=today();
-renderAll();
+renderAll();renderMealPlan();
 </script>
 </body>
 </html>
